@@ -3,7 +3,6 @@
 - 👀 I’m interested in software engineering, cybersecurity and new technologies
 - 🌱 I’m currently learning Rust
 - 🖥️ I am currently using Ubuntu and Windows for development
-- 🎓 Graduating July 2023! 
 
 ## 🔗 Links
 - <a href="https://www.linkedin.com/in/lewis-morris/" rel="nofollow noreferrer">
