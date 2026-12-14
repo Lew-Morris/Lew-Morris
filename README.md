@@ -1,101 +1,29 @@
-## Introduction
-- 👋 Hi, I’m @Lew-Morris
-- 👀 I’m interested in software engineering, cybersecurity and new technologies
-- 🌱 I’m currently learning Rust
-- 🖥️ I am currently using Ubuntu and Windows for development
+# Lewis Morris
 
-## 🔗 Links
-- <a href="https://www.linkedin.com/in/lewis-morris/" rel="nofollow noreferrer">
-  <img src="https://i.stack.imgur.com/gVE0j.png" alt="linkedin-logo"> LinkedIn
-</a>
+**Applied AI & Software Engineer · Dubai, UAE**
 
-- <a href="https://twitter.com/lew___" rel="nofollow noreferrer">
-  <img src="https://user-images.githubusercontent.com/78938056/234883076-a4f002c6-3531-4f26-bd6f-6b9bced04e73.svg" alt="twitter-logo" style="width:16px;height:16px;"> Twitter
-</a>
+I build AI applications and the software around them: retrieval pipelines, tool-using agents, APIs and user interfaces. My experience spans enterprise document AI, legal research, connected-vehicle services and independent consulting, with a focus on evaluation, testing and reliable integration into existing workflows.
 
+I'm looking for **Forward Deployed Engineer** and **Applied AI Engineer** roles.
 
-## Past Projects
-### University
-<details closed>
-  <summary>Filter2D</summary>
-    <br>
-    - A reimplementation of OpenCV's filter2D algorithm
-  <br>
-    - <b>Grade:</b> 78/100
-  <br>
-    - <a href="https://github.com/Lew-Morris/filter2D">Repository </a>
-  <br>
-    - <b>Module:</b> Computer Vision
-  <br>
-    - <b>Language:</b> Python
-</details>
+[LinkedIn](https://www.linkedin.com/in/lewis-morris/)
 
-<details closed>
-  <summary>Occupancy Grid Mapping</summary>
-  <br>
-    - An autonomous Webots robot designed to build an occupancy grid (map) of its surroundings
-  <br>
-    - <b>Repository</b> - Private until deadline has passed
-  <br>
-    - <b>Grade:</b> 72/100
-  <br>
-    - <b>Module:</b> Autonomous mobile robotics
-  <br>
-    - <b>Language:</b> Python
-  <br>
-<!--   <details closed> -->
-<!--     <summary>What I learned</summary> -->
-<!--     <br> -->
-<!--     - <b></b> -->
-<!-- </details> -->
-</details>  
+## Selected experience
 
-### A-Levels
-<details closed>
-  <summary>Password manager</summary>
-  <br>
-    - A locally stored password manager with a GUI, SMS 2FA for login, SHA256 and AES256 encryption, and a backup password/PIN to recover passwords.
-  <br>
-      - <b>Grade:</b> A
-  <br>
-    - <b>Subject:</b> Computer Science A-Level
-  <br>
-    - <b>Language:</b> VB.NET
-  <br>
-  <details closed>
-    <summary><b>Features</b></summary>
-    <br>
-      - User login with encrypted details stored in a MySQL database
-    <br>
-      - Multi-factor authentication using Twillio API(SMS)
-    <br>
-      - Salted and hashed passwords utilising AES-256, stored in an OpenSQL database
-    <br>
-      - Complex password generator with user-defined parameters
-    <br>
-      - An encrypted 32 character recovery key saved locally to prevent data loss
-    <br>
-  </details>
-  <details closed>
-    <summary><b>What I learned</b></summary>
-    <br>
-      - Experience in all stages of the SDLC (Software-Development-Life-Cycle)
-    <br>
-      - Encryption standards
-    <br>
-      - Secure personal data storage practices
-    <br>
-      - Account security practices (Unique passwords, 2FA)
-    <br>
-  </details>
-</details>
+- **Independent consulting:** Built an MCP-based recruitment workflow for candidate discovery, qualification and human-reviewed outreach. Separately audited and improved recommendation-engine correctness, with regression tests and a written technical report.
+- **Quible:** Built enterprise document AI with hybrid retrieval, reranking, streaming responses and LLM evaluations, alongside React/TypeScript interfaces and FastAPI services.
+- **Itifaq AI:** As technical co-founder, built and deployed legal research APIs, retrieval pipelines and specialist AI workflows using FastAPI and Qdrant.
+- **Jaguar Land Rover:** Developed connected-vehicle backend integrations and end-to-end API tests. Reduced CI pipeline runtime from **30 to 12 minutes** through parallel test execution.
 
-<!-- **More to be added soon!** -->
+## Technical focus
 
-<!-- Dropdown copy-paste -->
-<!-- 
-<details closed>
-  <summary>SUMMARY</summary>
-  <br>
-</details>
- -->
+- **AI:** RAG, hybrid search, reranking, tool calling, MCP, LLM evaluations and human approval workflows.
+- **Software:** Python, TypeScript, React, FastAPI, PostgreSQL, pgvector and Qdrant.
+- **Delivery:** Docker, GitHub Actions, GitLab CI, Playwright and automated regression testing.
+
+## Earlier public projects
+
+Much of my professional work lives in private repositories. These public projects are from university:
+
+- [3D Cellular Automata](https://github.com/Lew-Morris/3d-cellular-automata) — Rust and Bevy simulation built for my honours project.
+- [filter2D](https://github.com/Lew-Morris/filter2D) — Python/NumPy implementation of 2D image filtering, compared against OpenCV.
